@@ -1,0 +1,49 @@
+UserSide
+
+//Home.jsx
+poster of event 
+option to buy
+
+
+//Generate.jsx
+take name email phone usn (for college events)
+then navigate to /payment
+send data to backend or better to store in localstorage
+
+//Payment.jsx
+do the dummy payment 
+card upi bank
+if success then
+
+if(!alreadybooked)//
+genarte random TicketId
+qrData=ticketid,name,email
+generate qrcode with qrdata(image)
+store in DB with image url
+send email or pdf the qr code
+ navigate to /pass
+
+//Pass.jsx
+get ticket from backend and display
+show ticket of the event with details
+
+
+AdminSide
+//Check.jsx
+check if qr is valid
+
+//AllPass.jsx
+show all tickets with no of tickets booked and vacant
+
+
+
+
+
+work in progress
+it generates qr and gives data when scanned 
+scanner is working fine 
+reads qr code and console data 
+
+to do
+implement nodemailer to send email with pdf
+verify routes in backend

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Calligraffitti&display=swap');
+
+.addfont {
+    font-family: 'Calligraffitti', cursive;
+}
